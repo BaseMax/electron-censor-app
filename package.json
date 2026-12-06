@@ -38,6 +38,6 @@
   },
   "dependencies": {
     "electron-reload": "^2.0.0-alpha.1",
-    "glob": "^11.1.0"
+    "glob": "^14.0.6"
   }
 }
